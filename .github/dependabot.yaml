@@ -47,7 +47,6 @@ updates:
         patterns:
           - "*"
         exclude-patterns:
-          - "no.nav.tms*"
           - "gradle-wrapper"
         update-types:
           - "major"
