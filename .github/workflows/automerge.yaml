@@ -19,6 +19,6 @@ jobs:
         with:
           token: ${{ github.token }}
           merge-method: squash
-          auto-approve: 'false'
+          auto-approve: 'true'
           semver-filter: 'patch, minor'
           always-allow: 'gradle-wrapper'
